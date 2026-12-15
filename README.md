@@ -1,0 +1,1 @@
+[![Python CI Pipeline](https://github.com/Anastas2022/devops-lab/actions/workflows/ci.yml/badge.svg)] https://github.com/Anastas2022/devops-lab/actions/workflows/ci.yml
