@@ -58,7 +58,7 @@ jobs:
         flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
     - name: Генерация документов
       run: |
-        pdoc --html app.py --ogitutput-dir docs
+        pdoc -- app.py --ogitutput-dir docs
     - name: Сохранение артефакта документации
       uses: actions/upload-artifact@v4
       with:
